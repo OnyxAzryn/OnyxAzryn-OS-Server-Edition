@@ -27,6 +27,7 @@ modules:
         - kernel-cachyos-server
         - cachyos-settings
         - scx-scheds
+        - openssl3-lib
     remove:
       packages:
         # Kernel
