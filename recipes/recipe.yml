@@ -17,6 +17,10 @@ modules:
       - source: system
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
+  - type: script
+    snippets:
+      - "rm -rf /usr/lib/modules/*"
+
   - type: dnf
     repos:
       copr:
@@ -37,10 +41,6 @@ modules:
         - kernel-modules-extra
         - systemd-oomd-defaults
         - zram-generator-defaults
-        # ZFS
-        - zfs
-        - zfs-dracut
-        - zfs-kmod-common
 
   - type: initramfs
 
